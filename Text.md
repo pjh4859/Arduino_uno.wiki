@@ -9,4 +9,4 @@ Welcome to the Arduini_uno wiki!
 1. tool -> Device programming -> interface : ISP -> Apply -> Read 를 실행하면 오류가 난다 (디버거 모드이기 때문에)
 2. RESER_EN 을 연결 안 한 상태 -> Start Debugging -> Debug 탭 -> Disable debugWIRE and close 선택.
 3. Tool -> Device programming -> ISP(apply) ->Read -> Memories 탭 -> Flash 에 bootloader (program) -> RESET_EN 다시 연결.
-* 부트로더는 이두이노 폴더의 (`hardware/arduino/avr/bootloaders/optiboot/optiboot_atmega328.hex`로 함 (CPU 가 atmega328 일 경우) 
+* 부트로더는 이두이노 폴더의 `hardware/arduino/avr/bootloaders/optiboot/optiboot_atmega328.hex`로 함 (CPU 가 atmega328 일 경우) 
