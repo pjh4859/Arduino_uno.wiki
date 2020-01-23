@@ -10,3 +10,9 @@ Welcome to the Arduini_uno wiki!
 2. RESER_EN 을 연결 안 한 상태 -> Start Debugging -> Debug 탭 -> Disable debugWIRE and close 선택.
 3. Tool -> Device programming -> ISP(apply) ->Read -> Memories 탭 -> Flash 에 bootloader (program) -> RESET_EN 다시 연결.
 * 부트로더는 이두이노 폴더의 `hardware/arduino/avr/bootloaders/optiboot/optiboot_atmega328.hex`로 함 (CPU 가 atmega328 일 경우) 
+
+
+# 2.
+## Linux kernel 
+### make
+1. 설치할 것들. 
