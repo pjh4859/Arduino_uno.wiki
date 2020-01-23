@@ -16,3 +16,5 @@ Welcome to the Arduini_uno wiki!
 ## Linux kernel 
 ### make
 1. 설치할 것들. 
+ make-kpkg --initrd --revision=1.0 kernel_image
+ apt install libssl-dev
